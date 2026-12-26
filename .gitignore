@@ -1,0 +1,12 @@
+build/
+cmake-build-*/
+data/
+*.ndjson.gz
+!fixtures/sample_frames.ndjson.gz
+*.db
+*.db-shm
+*.db-wal
+.vscode/
+.DS_Store
+__pycache__/
+*.pyc
